@@ -49,5 +49,3 @@ http://109.205.166.68/server124/aztv/index3.m3u8?e=1676581573&st=AzGSZjk1DpXY1SL
 #EXTINF:-1 tvg-id="anewz" tvg-name="AnewZ TV" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="News",AnewZ TV
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="biznestv" tvg-name="Biznes TV" tvg-logo="https://yoda.az/logos/biznestv.png" group-title="Business",Biznes TV
-https://biznestv.az/hls/live.m3u8

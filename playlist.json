@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-05T12:16:59Z",
+  "updated": "2026-12-06T12:14:06Z",
   "counts": {
-    "verified": 25,
-    "unreachable": 17,
+    "verified": 24,
+    "unreachable": 18,
     "total": 42
   },
   "tiers": {
@@ -521,13 +521,14 @@
       "id": "biznestv",
       "name": "Biznes TV",
       "group": "Business",
-      "tier": "verified",
+      "tier": "unreachable",
       "url": "https://biznestv.az/hls/live.m3u8",
       "alt": [
         "https://str.yodacdn.net/biznestv/video.m3u8"
       ],
       "logo": "https://yoda.az/logos/biznestv.png",
-      "verified_from": "autoupdate.py from US"
+      "verified_from": "autoupdate.py from US",
+      "reason": "HTTP: HTTP Error 403: Forbidden"
     },
     {
       "id": "medeniyyet",
