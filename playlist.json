@@ -1,7 +1,7 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-07T13:50:54Z",
+  "updated": "2026-12-09T17:02:19Z",
   "counts": {
     "verified": 24,
     "unreachable": 18,
@@ -349,12 +349,13 @@
       "id": "haditv",
       "name": "Hadi TV",
       "group": "Religious",
-      "tier": "verified",
+      "tier": "unreachable",
       "res": "720p",
       "url": "https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8",
       "logo": "https://az.haditv.co.uk/pics/logo.png",
       "note": "Azerbaijani-language Shia religious channel",
-      "verified_from": "autoupdate.py from US"
+      "verified_from": "autoupdate.py from US",
+      "reason": "HTTP: HTTP Error 404: Not Found"
     },
     {
       "id": "aztv",
@@ -535,10 +536,10 @@
       "id": "medeniyyet",
       "name": "Mədəniyyət TV",
       "group": "Culture",
-      "tier": "unreachable",
+      "tier": "verified",
       "url": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
       "logo": "https://yoda.az/logos/medeniyyet.svg",
-      "reason": "str*.yodacdn.net now needs a per-viewer token (tied to IP and user agent, 24h expiry); HTTP 403 deny_backend from inside Azerbaijan too"
+      "verified_from": "autoupdate.py from US"
     },
     {
       "id": "arbgunesh",
