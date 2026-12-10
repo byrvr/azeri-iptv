@@ -1,7 +1,7 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-09T17:02:19Z",
+  "updated": "2026-12-10T18:35:09Z",
   "counts": {
     "verified": 24,
     "unreachable": 18,
@@ -179,7 +179,7 @@
         "Ses TV"
       ],
       "group": "News",
-      "tier": "verified",
+      "tier": "unreachable",
       "res": "720p",
       "url": "http://145.239.37.125:20458/maksimtv/maksimtv/playlist.m3u8",
       "logo": "https://sestv.az/assets/images/apple-touch-icon.png",
@@ -187,7 +187,8 @@
         "HTTP only",
         "bare IP on a reseller's server; can move without notice"
       ],
-      "verified_from": "Baku, AZ (AG Telekom), 2026-11-08"
+      "verified_from": "Baku, AZ (AG Telekom), 2026-11-08",
+      "reason": "HTTP: HTTP Error 403: Forbidden"
     },
     {
       "id": "cbcsport",
@@ -349,13 +350,12 @@
       "id": "haditv",
       "name": "Hadi TV",
       "group": "Religious",
-      "tier": "unreachable",
+      "tier": "verified",
       "res": "720p",
       "url": "https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8",
       "logo": "https://az.haditv.co.uk/pics/logo.png",
       "note": "Azerbaijani-language Shia religious channel",
-      "verified_from": "autoupdate.py from US",
-      "reason": "HTTP: HTTP Error 404: Not Found"
+      "verified_from": "autoupdate.py from US"
     },
     {
       "id": "aztv",
