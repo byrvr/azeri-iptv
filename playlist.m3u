@@ -22,8 +22,6 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 tvg-id="cbcsport" tvg-name="CBC Sport" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Sports",CBC Sport
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
-#EXTINF:-1 tvg-id="ktvmusic" tvg-name="KTV Music" group-title="Music",KTV Music
-https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
 #EXTINF:-1 tvg-id="yurdfmtv" tvg-name="Yurd FM TV" group-title="Music",Yurd FM TV
 https://restreamer.livetv.az/yurdfm.index.m3u8
 #EXTINF:-1 tvg-id="mediafmtv" tvg-name="Media FM TV" group-title="Music",Media FM TV

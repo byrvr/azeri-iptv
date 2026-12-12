@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-10T18:35:09Z",
+  "updated": "2026-12-12T18:34:27Z",
   "counts": {
-    "verified": 24,
-    "unreachable": 18,
+    "verified": 23,
+    "unreachable": 19,
     "total": 42
   },
   "tiers": {
@@ -226,11 +226,12 @@
       "id": "ktvmusic",
       "name": "KTV Music",
       "group": "Music",
-      "tier": "verified",
+      "tier": "unreachable",
       "res": "720p",
       "url": "https://cdn4.yayin.com.tr/bakixebertv/video.m3u8",
       "note": "Könül TV's music channel",
-      "verified_from": "autoupdate.py from US"
+      "verified_from": "autoupdate.py from US",
+      "reason": "HTTP: HTTP Error 403: Forbidden"
     },
     {
       "id": "yurdfmtv",
