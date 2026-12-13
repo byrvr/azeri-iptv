@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-12T18:34:27Z",
+  "updated": "2026-12-13T18:02:34Z",
   "counts": {
-    "verified": 23,
-    "unreachable": 19,
+    "verified": 24,
+    "unreachable": 18,
     "total": 42
   },
   "tiers": {
@@ -285,13 +285,12 @@
       "id": "gunaztv",
       "name": "GunAz TV",
       "group": "South Azerbaijan",
-      "tier": "unreachable",
+      "tier": "verified",
       "res": "576p",
       "url": "https://tv.gunaz.tv/hls/live.m3u8",
       "logo": "https://i.imgur.com/2ZnQazl.png",
       "note": "South Azerbaijani (Iranian Azeri) diaspora channel",
-      "verified_from": "Baku, AZ (AG Telekom), 2026-11-08",
-      "reason": "HTTP: HTTP Error 404: Not Found"
+      "verified_from": "autoupdate.py from US"
     },
     {
       "id": "vilayettv",
