@@ -45,5 +45,3 @@ https://str.yodacdn.net/azertv/index.m3u8
 #EXTINF:-1 tvg-id="anewz" tvg-name="AnewZ TV" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="News",AnewZ TV
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="medeniyyet" tvg-name="Mədəniyyət TV" tvg-logo="https://yoda.az/logos/medeniyyet.svg" group-title="Culture",Mədəniyyət TV
-https://str.yodacdn.net/medeniyyettele/index.m3u8

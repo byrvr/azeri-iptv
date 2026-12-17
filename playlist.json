@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-15T23:28:34Z",
+  "updated": "2026-12-17T10:05:45Z",
   "counts": {
-    "verified": 23,
-    "unreachable": 19,
+    "verified": 22,
+    "unreachable": 20,
     "total": 42
   },
   "tiers": {
@@ -537,10 +537,11 @@
       "id": "medeniyyet",
       "name": "Mədəniyyət TV",
       "group": "Culture",
-      "tier": "verified",
+      "tier": "unreachable",
       "url": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
       "logo": "https://yoda.az/logos/medeniyyet.svg",
-      "verified_from": "autoupdate.py from US"
+      "verified_from": "autoupdate.py from US",
+      "reason": "segment too small (9024B)"
     },
     {
       "id": "arbgunesh",
