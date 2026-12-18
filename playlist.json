@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-17T10:05:45Z",
+  "updated": "2026-12-18T09:53:35Z",
   "counts": {
-    "verified": 22,
-    "unreachable": 20,
+    "verified": 23,
+    "unreachable": 19,
     "total": 42
   },
   "tiers": {
@@ -285,13 +285,12 @@
       "id": "gunaztv",
       "name": "GunAz TV",
       "group": "South Azerbaijan",
-      "tier": "unreachable",
+      "tier": "verified",
       "res": "576p",
       "url": "https://tv.gunaz.tv/hls/live.m3u8",
       "logo": "https://i.imgur.com/2ZnQazl.png",
       "note": "South Azerbaijani (Iranian Azeri) diaspora channel",
-      "verified_from": "autoupdate.py from US",
-      "reason": "HTTP: HTTP Error 404: Not Found"
+      "verified_from": "autoupdate.py from US"
     },
     {
       "id": "vilayettv",
@@ -363,12 +362,12 @@
       "name": "AzTV",
       "group": "General",
       "tier": "verified",
-      "url": "https://str.yodacdn.net/azertv/index.m3u8",
+      "url": "https://operativmm.az/tvs/az/stream9/index.m3u8",
       "logo": "https://yoda.az/logos/aztv.svg",
       "epg": "https://azepg.ddns.net/aztv/15_days_archive__aztv_desc.xml",
       "alt": [
-        "https://operativmm.az/tvs/az/stream9/index.m3u8",
-        "http://109.205.166.68/server124/aztv/index3.m3u8?e=1676581573&st=AzGSZjk1DpXY1SLc1m4OvA"
+        "http://109.205.166.68/server124/aztv/index3.m3u8?e=1676581573&st=AzGSZjk1DpXY1SLc1m4OvA",
+        "https://str.yodacdn.net/azertv/index.m3u8"
       ],
       "verified_from": "autoupdate.py from US"
     },
