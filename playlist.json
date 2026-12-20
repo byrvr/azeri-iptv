@@ -1,10 +1,10 @@
 {
   "name": "Azərbaycan IPTV",
   "description": "Free-to-air Azerbaijani TV channels, HLS live streams.",
-  "updated": "2026-12-18T09:53:35Z",
+  "updated": "2026-12-20T09:35:16Z",
   "counts": {
-    "verified": 23,
-    "unreachable": 19,
+    "verified": 22,
+    "unreachable": 20,
     "total": 42
   },
   "tiers": {
@@ -152,12 +152,13 @@
       "id": "bakutv",
       "name": "Baku TV",
       "group": "News",
-      "tier": "verified",
+      "tier": "unreachable",
       "res": "1080p",
       "url": "https://rtmp.baku.tv/hls/bakutv.m3u8",
       "logo": "https://yoda.az/logos/bakutv.webp",
       "epg": "https://azepg.ddns.net/aztv/15_days_archive__bakutv_desc.xml",
-      "verified_from": "autoupdate.py from US"
+      "verified_from": "autoupdate.py from US",
+      "reason": "HTTP: HTTP Error 403: Forbidden"
     },
     {
       "id": "apatv",
